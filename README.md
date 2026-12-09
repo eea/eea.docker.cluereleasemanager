@@ -9,7 +9,7 @@ project](https://github.com/eea/ClueReleaseManager).
 ## Supported tags and respective Dockerfile links
 
 - [`:latest`  (*Dockerfile*)](https://github.com/eea/eea.docker.cluereleasemanager/blob/master/Dockerfile)
-- [`:2.1` (*Dockerfile*)](https://github.com/eea/eea.docker.cluereleasemanager/blob/2.1/Dockerfile)
+- [`:3.0` (*Dockerfile*)](https://github.com/eea/eea.docker.cluereleasemanager/blob/3.0/Dockerfile)
 
 See [older versions](https://github.com/eea/eea.docker.cluereleasemanager/releases)
 
